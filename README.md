@@ -35,7 +35,11 @@ claude --plugin-dir /path/to/androidgent
 ### Method 2: From marketplace
 
 ```bash
-/plugin install androidgent@claude-plugin-directory
+# Add to marketplace
+/plugin add androidgent@dao0203-androidgent
+
+# Install the plugin
+/plugin install androidgent@dao0203-androidgent
 ```
 
 ## Quick Start

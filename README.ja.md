@@ -32,10 +32,14 @@ Claudeが操作を実行し、完了したら報告してくれます。
 claude --plugin-dir /path/to/androidgent
 ```
 
-### 方法2: マーケットプレイスから（近日公開）
+### 方法2: マーケットプレイスから
 
 ```bash
-/plugin install androidgent@claude-plugin-directory
+# マーケットプレイスに追加
+/plugin add androidgent@dao0203-androidgent
+
+# プラグインをインストール
+/plugin install androidgent@dao0203-androidgent
 ```
 
 ## クイックスタート
