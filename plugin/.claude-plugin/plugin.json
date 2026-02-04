@@ -1,0 +1,20 @@
+{
+  "name": "androidgent",
+  "description": "Your AI agent that operates Android for you. Tell Claude what to do - it will tap, swipe, type, and navigate to get it done.",
+  "version": "1.0.0",
+  "author": {
+    "name": "dao0203"
+  },
+  "repository": "https://github.com/dao0203/androidgent",
+  "homepage": "https://github.com/dao0203/androidgent",
+  "keywords": [
+    "android",
+    "adb",
+    "ai-agent",
+    "automation",
+    "ui-operation",
+    "gesture",
+    "development"
+  ],
+  "license": "MIT"
+}

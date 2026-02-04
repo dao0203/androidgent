@@ -1,0 +1,39 @@
+{
+  "name": "androidgent-marketplace",
+  "owner": {
+    "name": "dao0203"
+  },
+  "metadata": {
+    "description": "Androidgent is an AI agent that operates Android for you. Tell Claude what to do - it will tap, swipe, type, and navigate to get it done.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "androidgent",
+      "source": "./plugin",
+      "description": "Your visual check assistant for Android development. Ask Claude to navigate, look, and report what's on screen - no test scripts needed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "dao0203"
+      },
+      "homepage": "https://github.com/dao0203/androidgent",
+      "repository": "https://github.com/dao0203/androidgent",
+      "license": "MIT",
+      "keywords": [
+        "android",
+        "adb",
+        "visual-check",
+        "assistant",
+        "screenshot",
+        "development"
+      ],
+      "category": "development",
+      "tags": [
+        "android",
+        "adb",
+        "ui-testing",
+        "visual-check"
+      ]
+    }
+  ]
+}
